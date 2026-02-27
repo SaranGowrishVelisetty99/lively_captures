@@ -7,7 +7,7 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: 'Spline Page',
+  title: 'Lively Captures',
   description: 'Responsive spline layout',
 };
 
